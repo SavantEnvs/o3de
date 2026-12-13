@@ -1,0 +1,9 @@
+{
+    "name": "Root",
+    "typeId": "{3F9D8E21-6A4B-4C2D-8E7F-1A2B3C4D5E6F}",
+    "version": 1,
+    "Objects": [
+        { "field": "int", "typeName": "int", "typeId": "{72039442-EB38-4D42-A1AD-CB68F7E0EEF6}", "value": 42 },
+        { "field": "string", "typeName": "AZStd::string", "typeId": "{03AAAB3F-5C47-5A66-9EBC-D5FA4DB353C9}", "value": "hello" }
+    ]
+}

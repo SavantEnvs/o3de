@@ -1,0 +1,1 @@
+[{"op":"add","path":"/O3DE/Fuzz/list/-","value":9},{"op":"replace","path":"/O3DE/Fuzz/name","value":"n"},{"op":"move","from":"/O3DE/Fuzz/nested","path":"/O3DE/x"},{"op":"copy","from":"/O3DE/x","path":"/O3DE/y"},{"op":"test","path":"/O3DE/y/flag","value":true},{"op":"remove","path":"/O3DE/Fuzz/list/0"}]

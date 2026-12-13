@@ -1,0 +1,1 @@
+game -level town --fps=60 -tags a,b,c --path="x y" /regset=/O3DE/a=1 extra

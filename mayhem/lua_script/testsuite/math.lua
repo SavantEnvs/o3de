@@ -1,0 +1,10 @@
+local a = Vector3(1, 2, 3)
+local b = Vector3(4, 5, 6)
+local m = Matrix4x4.CreateIdentity()
+local t = Transform.CreateIdentity()
+local r = FuzzCalls.Combine(m, m, m, m, t, t, a, b)
+local s = FuzzCalls.Sum(a, b, a, b, a, b)
+local j = FuzzCalls.Join("a", "b", "c", "d")
+local q = Quaternion.CreateRotationZ(0.5)
+local v = q:TransformVector(a):GetNormalized()
+for i = 1, 10 do a = a + b * i end

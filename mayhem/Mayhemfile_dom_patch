@@ -1,0 +1,11 @@
+project: savantenvs/o3de
+target: dom_patch
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dom_patch/testsuite
+
+cmds:
+  - cmd: /mayhem/build/fuzz/bin/profile/o3de_dom_patch_fuzzer
+    libfuzzer: true
+    timeout: 5

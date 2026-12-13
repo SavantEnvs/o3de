@@ -1,0 +1,10 @@
+<ObjectStream version="3">
+	<Class name="Root" version="1" type="{3F9D8E21-6A4B-4C2D-8E7F-1A2B3C4D5E6F}">
+		<Class name="int" field="int" value="42" type="{72039442-EB38-4D42-A1AD-CB68F7E0EEF6}"/>
+		<Class name="AZStd::string" field="string" value="hello" type="{03AAAB3F-5C47-5A66-9EBC-D5FA4DB353C9}"/>
+		<Class name="Vector3" field="position" value="1.0000000 2.0000000 3.0000000" type="{8379EB7D-01FA-4538-B64B-A6543B4BE73D}"/>
+		<Class name="AZStd::vector" field="list" type="{8A3B2D67-6D69-5E3D-83D1-4A1C1E1E7D8A}">
+			<Class name="int" field="element" value="3" type="{72039442-EB38-4D42-A1AD-CB68F7E0EEF6}"/>
+		</Class>
+	</Class>
+</ObjectStream>

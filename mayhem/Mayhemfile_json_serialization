@@ -1,0 +1,11 @@
+project: savantenvs/o3de
+target: json_serialization
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json_serialization/testsuite
+
+cmds:
+  - cmd: /mayhem/build/fuzz/bin/profile/o3de_json_serialization_fuzzer
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,8 @@
+fz_i32 42
+fz_vec3 1.5,2,3
+fz_string "hello world"
+fz_enum Five
+fz_color 255,128,0,255
+fz_func a b c
+fz_bool true
+fz_readonly 3

@@ -1,0 +1,11 @@
+project: savantenvs/o3de
+target: regex
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/regex/testsuite
+
+cmds:
+  - cmd: /mayhem/build/fuzz/bin/profile/o3de_regex_fuzzer
+    libfuzzer: true
+    timeout: 5
